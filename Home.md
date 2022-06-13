@@ -13,6 +13,10 @@ Based on the current architecture, the web app communicates with backend service
  
 For example: Once the user email is verified, the WebSocket application exposes an event called EMAIL_VERIFIED that calls the Sailthru API to create a user account on the Sailthru side, send verified email to the user, send data to Reuters Product Connector and Link Free subscription.
 
+# Authentication
+Arc Identity server is responsible for managing user authentication, Once the user is successfully authenticated, it returns the JWT access token and refresh token as a response which is used to create a token scope on the client-side and is used in subsequent requests to access secured content/APIs
+![Blank diagram](https://user-images.githubusercontent.com/107416170/173406244-51214d54-467a-48b4-8424-a2f983b2d2a5.png)
+
 # Package: RCOM-Raptor-UI_Subscription
 The current subscription package contains all the subscription-related components i.e., forms, flows, pages, and hooks that facilitate user registration, verify email, sign in, and reset passwords.
 
@@ -87,10 +91,6 @@ This component uses Reuters product connector API. It exposes the following func
 
 ## 3. Sail Thru
 This component is used to interact with Sailthru API to add a user to email to the mailing list to send newsletters
-
-# Authentication
-Arc Identity server is responsible for managing user authentication, Once the user is successfully authenticated, it returns the JWT access token and refresh token as a response which is used to create a token scope on the client-side and is used in subsequent requests to access secured content/APIs
-![Blank diagram](https://user-images.githubusercontent.com/107416170/173406244-51214d54-467a-48b4-8424-a2f983b2d2a5.png)
 
 
 
