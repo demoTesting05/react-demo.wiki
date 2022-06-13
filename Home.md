@@ -125,6 +125,12 @@ Example: /following-feed/COMPANY/tesla
 
 
 # RCOM Registration Journey
+## Registration Flow
+![Flowchart (1)](https://user-images.githubusercontent.com/107416170/173409893-22834acf-8ac9-4fd5-b485-5ac796e5be7e.png)
+
+## Fields Captured
+
+
 
 
 
