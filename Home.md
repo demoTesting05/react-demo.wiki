@@ -73,6 +73,15 @@ This component uses Reuters product connector API. It exposes the following func
 * createOrder
 * getPaymentMethods
 * getSubscriptions
+### The same API is used to populate the following form-fields
+* Industry
+* Job Level
+* Job Role
+* Industry Legal
+
+
+## 3. Sail Thru
+
 
 
 
