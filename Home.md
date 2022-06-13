@@ -32,8 +32,7 @@ The ARC SDK provides following functions and properties to access ARC Identity f
 * Identity.facebookSignOn
 * Identity.initGoogleLogin
 * Identity.googleSignOn
-Arc Custom Fields (Attributes)
-***
+### Arc Custom Fields (Attributes)
 The following custom fields are used to keep the user information on the arc side. These field are specific to reuters.com
 * Access Code
 * Access Code Validated
