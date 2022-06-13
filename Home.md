@@ -32,4 +32,37 @@ The ARC SDK provides following functions and properties to access ARC Identity f
 * Identity.facebookSignOn
 * Identity.initGoogleLogin
 * Identity.googleSignOn
+Arc Custom Fields (Attributes)
+***
+The following custom fields are used to keep the user information on the arc side. These field are specific to reuters.com
+* Access Code
+* Access Code Validated
+* Admin
+* Afternoon Docket
+* Announcements & Offers
+* Country
+* Daily Docket
+* Geolocation
+* Industry
+* Industry Job Role
+* Job Level
+* Job Role/Job Area
+* Newsletter Subscription
+* Organization Account
+* Organization Type
+* Organization Type Segment
+* Subscription Plan
+* Subscription Status
+* T&C Acceptance
+* Registration Type
+* Sailthru-uuid
+* Reuters Power Up
+* Reuters Auto File
+* Global Healthcare
+* Global Investor
+* Technology Roundup
+* Sustainable Switch
+* Preferred Section
+* onboardingOfferedCount
+
 
