@@ -64,4 +64,16 @@ The following custom fields are used to keep the user information on the arc sid
 * Preferred Section
 * onboardingOfferedCount
 
+## 2. RCP Proxy
+This component uses Reuters product connector API. It exposes the following functions to access subscription and payment-related features
+* getZuoraHostPage
+* createBillingAccount
+* updateBillingAccount
+* getBillingAccount
+* createOrder
+* getPaymentMethods
+* getSubscriptions
+
+
+
 
