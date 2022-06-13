@@ -5,8 +5,13 @@ This document provides an architectural overview of the current user registratio
 * Standard User
 * Emerald/Admin User
 
-# Registration Flow
-![Flowchart (1)](https://user-images.githubusercontent.com/107416170/173371713-c1d5ae83-1da2-467e-b39f-dd317dd07cf0.png)
+# Registration Architecture
+![API flowchart with swimlanes example](https://user-images.githubusercontent.com/107416170/173405098-7f77f4b3-e052-4de4-a8bc-761313e045e9.png)
+
+# Communication
+Based on the current architecture, the web app communicates with backend services through the arc web socket application. Every time something happens on the arc side the arc exposes the appropriate event on the WebSocket application that in turn uses backend service(s) to perform the required functionality.
+ 
+For example: Once the user email is verified, the WebSocket application exposes an event called EMAIL_VERIFIED that calls the Sailthru API to create a user account on the Sailthru side, send verified email to the user, send data to Reuters Product Connector and Link Free subscription.
 
 # Package: RCOM-Raptor-UI_Subscription
 The current subscription package contains all the subscription-related components i.e., forms, flows, pages, and hooks that facilitate user registration, verify email, sign in, and reset passwords.
