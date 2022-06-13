@@ -6,7 +6,7 @@ This document provides an architectural overview of the current user registratio
 * Emerald/Admin User
 
 # Registration Architecture
-![API flowchart with swimlanes example](https://user-images.githubusercontent.com/107416170/173405098-7f77f4b3-e052-4de4-a8bc-761313e045e9.png)
+![API flowchart with swimlanes example (1)](https://user-images.githubusercontent.com/107416170/173407090-97ab26bf-1795-4c57-9337-0a641315b6c5.png)
 
 # Communication
 Based on the current architecture, the web app communicates with backend services through the arc web socket application. Every time something happens on the arc side the arc exposes the appropriate event on the WebSocket application that in turn uses backend service(s) to perform the required functionality.
@@ -91,6 +91,7 @@ This component is used to interact with Sailthru API to add a user to email to t
 # Authentication
 Arc Identity server is responsible for managing user authentication, Once the user is successfully authenticated, it returns the JWT access token and refresh token as a response which is used to create a token scope on the client-side and is used in subsequent requests to access secured content/APIs
 ![Blank diagram](https://user-images.githubusercontent.com/107416170/173406244-51214d54-467a-48b4-8424-a2f983b2d2a5.png)
+
 
 
 
