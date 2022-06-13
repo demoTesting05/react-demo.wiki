@@ -14,3 +14,22 @@ The current subscription package contains all the subscription-related component
 # Service Components
 ## 1. API Proxy (Middleware)
 In the current subscription package, this component uses arc identity SDK that allows a user to communicate with the ARC API. It is also responsible for managing the JWT, sign-in, sign-out, registration, and any other self-service account management functions. This component is configured using an environment-specific API origin.
+The ARC SDK provides following functions and properties to access ARC Identity features 
+* Identity.signUp
+* Identity.isLoggedIn 
+* Identity.requestResetPassword
+* Identity.resetPassword.
+* Identity.getUserProfile
+* Identity.updateUserProfile
+* Identity.requestVerifyEmail
+* Identity.verifyEmail
+* Identity.updatePassword
+* Identity.requestDeleteAccount
+* Identity.extendSession
+* Identity.requestOTALink
+* Identity.redeemOTALink
+* Identity.initFacebookLogin
+* Identity.facebookSignOn
+* Identity.initGoogleLogin
+* Identity.googleSignOn
+
