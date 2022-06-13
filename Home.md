@@ -1,2 +1,12 @@
 # Introduction
 This document provides an architectural overview of the current user registration flow that allows a user to register itself with RCOM products/services. Also, explains the function and mechanisms used in the current registration process.
+
+# User Types
+* Standard User
+* Emerald/Admin User
+
+# Registration Flow
+![Flowchart (1)](https://user-images.githubusercontent.com/107416170/173371713-c1d5ae83-1da2-467e-b39f-dd317dd07cf0.png)
+
+# Package: RCOM-Raptor-UI_Subscription
+The current subscription package contains all the subscription-related components i.e., forms, flows, pages, and hooks that facilitate user registration, verify email, sign in, and reset passwords.
