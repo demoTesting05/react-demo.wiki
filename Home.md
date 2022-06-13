@@ -12,4 +12,4 @@ This document provides an architectural overview of the current user registratio
 The current subscription package contains all the subscription-related components i.e., forms, flows, pages, and hooks that facilitate user registration, verify email, sign in, and reset passwords.
 
 # Service Components
-## API Proxy
+1. ## API Proxy
