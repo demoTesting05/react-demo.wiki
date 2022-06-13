@@ -129,6 +129,14 @@ Example: /following-feed/COMPANY/tesla
 ![Flowchart (1)](https://user-images.githubusercontent.com/107416170/173409893-22834acf-8ac9-4fd5-b485-5ac796e5be7e.png)
 
 ## Fields Captured
+* First Name 
+* Last Name
+* Email
+* Password
+* Industry (Optional- Populated using RPC)
+* Job Role/Job Area (Optional- Populated using RPC)
+* Job Level (optional- Populated using RPC)
+* Country/Territory (This field is populated using a static list and calls the native ARC geolocation API that examines the user’s IP Address and returns the country)
 
 ## Step one: Sign up
 * To start the Registration journey users click on a ‘Register’ button and are directed to the www.reuters.com/signup page
