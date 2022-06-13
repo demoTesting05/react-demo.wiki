@@ -20,6 +20,10 @@ Arc Identity server is responsible for managing user authentication, Once the us
 # Package: RCOM-Raptor-UI_Subscription
 The current subscription package contains all the subscription-related components i.e., forms, flows, pages, and hooks that facilitate user registration, verify email, sign in, and reset passwords.
 
+# Form-Libraries
+* react-hook-form
+* Yup
+
 # Service Components
 ## 1. API Proxy (Middleware)
 In the current subscription package, this component uses arc identity SDK that allows a user to communicate with the ARC API. It is also responsible for managing the JWT, sign-in, sign-out, registration, and any other self-service account management functions. This component is configured using an environment-specific API origin.
@@ -91,6 +95,37 @@ This component uses Reuters product connector API. It exposes the following func
 
 ## 3. Sail Thru
 This component is used to interact with Sailthru API to add a user to email to the mailing list to send newsletters
+
+# SPA Routing
+The routing for the MyView application has been configured using the following static route paths
+
+## My View
+* /myview
+* /myview/:entity
+* /myview/:entity/:value
+
+## Preferences
+* /preferences
+* /preferences/:section
+
+## Following-Feed
+* /following-feed
+* /following-feed/:entity  
+* /following-feed/:entity/:value
+
+## My-follows:
+* /Myfollows
+* /Myfollows/:entity
+* /Myfollows/:entity/:value
+
+## Saved:
+* /Saved
+
+Example: /following-feed/COMPANY/tesla
+
+
+# RCOM Registration Journey
+
 
 
 
